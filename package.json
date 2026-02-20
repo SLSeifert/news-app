@@ -4,7 +4,7 @@
   "source": "index.html",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "starts": "parcel --open"
+    "start": "parcel --open"
   },
   "keywords": [],
   "author": "Stephen Seifert",
@@ -12,5 +12,8 @@
   "description": "This is a sample news website.",
   "devDependencies": {
     "parcel": "^2.16.4"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.8"
   }
 }
